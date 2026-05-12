@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générator Card</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="global">
+        <form action="">
+            <h1>Card Generator</h1>
+            <p>Interface moderne permettant de mettre 
+                en valeur un profil avec un style simple.</p>
+
+            <!-- bloc name & first name -->
+            <section class="Name">
+                <div class="First_name">
+                    <label for="">Nom <span>*</span> </label>
+                    <input type="text" placeholder="John" id="name">
+
+                </div>
+
+                <div class="First_name">
+                    <label for="">Prenom <span>*</span> </label>
+                    <input type="text" placeholder="Doe" id="firstName">
+
+                </div>
+            </section>
+
+            <!-- bloc poste  -->
+
+            <section class="Poste">
+                <div class="poste_name">
+                    <label for="">Poste <span>*</span></label>
+                    <input type="text" placeholder="Développeur web Full-stack" id="poste">
+                </div>
+            </section>
+
+            <!-- bloc  tel and adresse -->
+             <section class="call">
+                <div class="call_name">
+                    <label for="">Téléphone <span>*</span></label>
+                    <input type="tel" placeholder="07********" id="telephone">
+                </div>
+
+                 <div class="call_name">
+                    <label for="">Adresse <span>*</span></label>
+                    <input type="text" placeholder="1 rue Alfred de Vigny..." id="adresse">
+                </div>
+            </section>
+
+             <!-- bloc  net -->
+             <section class="network">
+                <div class="network_name">
+                    <label for="">Site web</label>
+                    <input type="url" placeholder="https:..." id="network">
+                </div>
+
+                 <div class="network_name">
+                    <label for="">LinkdIn</label>
+                    <input type="text" placeholder="John Doe..." id="linkdin">
+                </div>
+            </section>
+
+             <!-- bloc  color -->
+             <section class="color">
+                <div class="color_name">
+                    <label for="">Color</label>
+                    <input type="color" placeholder="https:..." id="color">
+                </div>
+
+                 
+            </section>
+
+            <!-- bloc button -->
+
+            <div class="btn">
+                <button type="submit" id="Commencer">Commencer</button>
+            </div>
+
+
+        </form>
+     
+        <div id="blockResultat">
+
+        </div> 
+        </section>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+</body>
+</html>
